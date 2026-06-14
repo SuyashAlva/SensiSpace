@@ -1,20 +1,20 @@
 {
     "resnet": {
-        "accuracy": 0.8198,
-        "precision": 0.8164,
-        "recall": 0.8151,
-        "f1": 0.8151,
-        "inference_time_ms": 0.1814,
-        "train_time_s": 245.03,
+        "accuracy": 0.8167,
+        "precision": 0.8127,
+        "recall": 0.8116,
+        "f1": 0.8115,
+        "inference_time_ms": 0.2844,
+        "train_time_s": 203.59,
         "parameters": 5130
     },
     "baby_dragon": {
-        "accuracy": 0.9587,
+        "accuracy": 0.9576,
         "precision": 0.9578,
-        "recall": 0.9601,
-        "f1": 0.9585,
-        "inference_time_ms": 0.604,
-        "train_time_s": 3658.4,
+        "recall": 0.9569,
+        "f1": 0.9568,
+        "inference_time_ms": 0.2096,
+        "train_time_s": 1224.9,
         "parameters": 2032275
     }
 }
